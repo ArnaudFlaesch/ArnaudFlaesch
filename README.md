@@ -93,38 +93,38 @@ Ce profil regroupe mes projets personnels ainsi que des projets réalisés duran
 
 ## 🏅 Certifications
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center"><b>Google Cloud</b></td>
+    <td align="center" width="15%"><b>Google Cloud</b></td>
     <td align="center">
-      <a href="https://www.credly.com/badges/b849f990-e002-40ac-b8dd-ac3f5f9fa211"><img src="badges/cloud-digital-leader-certification.png" height="90" alt="Cloud Digital Leader"/></a>
-      <a href="https://www.credly.com/badges/6fc2687b-3a79-4828-b164-f5da38917bd0"><img src="badges/professional-cloud-developer-certification.png" height="90" alt="Professional Cloud Developer"/></a>
+      <a href="https://www.credly.com/badges/b849f990-e002-40ac-b8dd-ac3f5f9fa211"><picture><source media="(max-width: 767px)" srcset="badges/cloud-digital-leader-certification.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/cloud-digital-leader-certification.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/cloud-digital-leader-certification.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/cloud-digital-leader-certification.png" width="106" height="106"/><img src="badges/cloud-digital-leader-certification.png" height="120" alt="Cloud Digital Leader"/></picture></a>
+      <a href="https://www.credly.com/badges/6fc2687b-3a79-4828-b164-f5da38917bd0"><picture><source media="(max-width: 767px)" srcset="badges/professional-cloud-developer-certification.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/professional-cloud-developer-certification.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/professional-cloud-developer-certification.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/professional-cloud-developer-certification.png" width="106" height="106"/><img src="badges/professional-cloud-developer-certification.png" height="120" alt="Professional Cloud Developer"/></picture></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>GitHub</b></td>
+    <td align="center" width="15%"><b>GitHub</b></td>
     <td align="center">
-      <a href="https://www.credly.com/badges/85ef131c-c299-4bd5-aa55-77141c16c822"><img src="badges/github-foundations.png" height="90" alt="GitHub Foundations"/></a>
-      <a href="https://www.credly.com/badges/bcc83162-8396-4e95-b73d-b89ad2658027"><img src="badges/github-actions.png" height="90" alt="GitHub Actions"/></a>
-      <a href="https://www.credly.com/badges/a20775eb-8713-4013-b0fe-d5e359a543e8"><img src="badges/github-advanced-security.png" height="90" alt="GitHub Advanced Security"/></a>
-      <a href="https://learn.microsoft.com/fr-fr/users/arnaudflaesch-5043/credentials/84831c38dd0a695a"><img src="badges/github-administration.png" height="90" alt="GitHub Administration"/></a>
-      <a href="https://www.credly.com/badges/e8fd9833-c41b-40b9-8af6-7c7105b7f5c2"><img src="badges/github-copilot.png" height="90" alt="GitHub Copilot"/></a>
+      <a href="https://www.credly.com/badges/85ef131c-c299-4bd5-aa55-77141c16c822"><picture><source media="(max-width: 767px)" srcset="badges/github-foundations.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/github-foundations.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/github-foundations.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/github-foundations.png" width="106" height="106"/><img src="badges/github-foundations.png" height="120" alt="GitHub Foundations"/></picture></a>
+      <a href="https://www.credly.com/badges/bcc83162-8396-4e95-b73d-b89ad2658027"><picture><source media="(max-width: 767px)" srcset="badges/github-actions.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/github-actions.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/github-actions.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/github-actions.png" width="106" height="106"/><img src="badges/github-actions.png" height="120" alt="GitHub Actions"/></picture></a>
+      <a href="https://www.credly.com/badges/a20775eb-8713-4013-b0fe-d5e359a543e8"><picture><source media="(max-width: 767px)" srcset="badges/github-advanced-security.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/github-advanced-security.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/github-advanced-security.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/github-advanced-security.png" width="106" height="106"/><img src="badges/github-advanced-security.png" height="120" alt="GitHub Advanced Security"/></picture></a>
+      <a href="https://learn.microsoft.com/fr-fr/users/arnaudflaesch-5043/credentials/84831c38dd0a695a"><picture><source media="(max-width: 767px)" srcset="badges/github-administration.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/github-administration.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/github-administration.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/github-administration.png" width="106" height="106"/><img src="badges/github-administration.png" height="120" alt="GitHub Administration"/></picture></a>
+      <a href="https://www.credly.com/badges/e8fd9833-c41b-40b9-8af6-7c7105b7f5c2"><picture><source media="(max-width: 767px)" srcset="badges/github-copilot.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/github-copilot.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/github-copilot.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/github-copilot.png" width="106" height="106"/><img src="badges/github-copilot.png" height="120" alt="GitHub Copilot"/></picture></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Scrum.org</b></td>
+    <td align="center" width="15%"><b>Scrum.org</b></td>
     <td align="center">
-      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSM1.png" height="85" alt="PSM I"/></a>
-      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSM2.png" height="85" alt="PSM II"/></a>
-      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSPO1.png" height="85" alt="PSPO I"/></a>
-      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSPO2.png" height="85" alt="PSPO II"/></a>
-      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSK1.png" height="85" alt="PSK I"/></a>
+      <a href="https://www.scrum.org/user/1355891/"><picture><source media="(max-width: 767px)" srcset="badges/PSM1.png" width="75" height="75"/><source media="(max-width: 1011px)" srcset="badges/PSM1.png" width="68" height="68"/><source media="(max-width: 1149px)" srcset="badges/PSM1.png" width="77" height="77"/><source media="(max-width: 1279px)" srcset="badges/PSM1.png" width="100" height="100"/><img src="badges/PSM1.png" height="113" alt="PSM I"/></picture></a>
+      <a href="https://www.scrum.org/user/1355891/"><picture><source media="(max-width: 767px)" srcset="badges/PSM2.png" width="75" height="75"/><source media="(max-width: 1011px)" srcset="badges/PSM2.png" width="68" height="68"/><source media="(max-width: 1149px)" srcset="badges/PSM2.png" width="77" height="77"/><source media="(max-width: 1279px)" srcset="badges/PSM2.png" width="100" height="100"/><img src="badges/PSM2.png" height="113" alt="PSM II"/></picture></a>
+      <a href="https://www.scrum.org/user/1355891/"><picture><source media="(max-width: 767px)" srcset="badges/PSPO1.png" width="75" height="75"/><source media="(max-width: 1011px)" srcset="badges/PSPO1.png" width="68" height="68"/><source media="(max-width: 1149px)" srcset="badges/PSPO1.png" width="77" height="77"/><source media="(max-width: 1279px)" srcset="badges/PSPO1.png" width="100" height="100"/><img src="badges/PSPO1.png" height="113" alt="PSPO I"/></picture></a>
+      <a href="https://www.scrum.org/user/1355891/"><picture><source media="(max-width: 767px)" srcset="badges/PSPO2.png" width="75" height="75"/><source media="(max-width: 1011px)" srcset="badges/PSPO2.png" width="68" height="68"/><source media="(max-width: 1149px)" srcset="badges/PSPO2.png" width="77" height="77"/><source media="(max-width: 1279px)" srcset="badges/PSPO2.png" width="100" height="100"/><img src="badges/PSPO2.png" height="113" alt="PSPO II"/></picture></a>
+      <a href="https://www.scrum.org/user/1355891/"><picture><source media="(max-width: 767px)" srcset="badges/PSK1.png" width="75" height="75"/><source media="(max-width: 1011px)" srcset="badges/PSK1.png" width="68" height="68"/><source media="(max-width: 1149px)" srcset="badges/PSK1.png" width="77" height="77"/><source media="(max-width: 1279px)" srcset="badges/PSK1.png" width="100" height="100"/><img src="badges/PSK1.png" height="113" alt="PSK I"/></picture></a>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Scaled Agile</b></td>
+    <td align="center" width="15%"><b>Scaled Agile</b></td>
     <td align="center">
-      <a href="https://www.credly.com/badges/73047751-ef1f-47b9-a0d1-6c4f24319c61"><img src="badges/certified-safe-6-agilist.png" height="90" alt="SAFe 6 Agilist"/></a>
+      <a href="https://www.credly.com/badges/73047751-ef1f-47b9-a0d1-6c4f24319c61"><picture><source media="(max-width: 767px)" srcset="badges/certified-safe-6-agilist.png" width="80" height="80"/><source media="(max-width: 1011px)" srcset="badges/certified-safe-6-agilist.png" width="72" height="72"/><source media="(max-width: 1149px)" srcset="badges/certified-safe-6-agilist.png" width="82" height="82"/><source media="(max-width: 1279px)" srcset="badges/certified-safe-6-agilist.png" width="106" height="106"/><img src="badges/certified-safe-6-agilist.png" height="120" alt="SAFe 6 Agilist"/></picture></a>
     </td>
   </tr>
 </table>
