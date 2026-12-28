@@ -1,76 +1,135 @@
-# Bonjour 👋
+<!-- markdownlint-disable MD013 MD041 -->
+<div align="center">
 
-Je m'appelle Arnaud et je suis développeur.
-Vous trouverez ici les projets personnels sur lesquels je travaille, ainsi que des projets réalisés durant mes années d'études.
+<h1>Arnaud Flaesch</h1>
 
-👨‍💻 Je travaille actuellement en tant que développeur d'applications chez l'[Institut Pasteur](https://www.pasteur.fr/).
-J'ai principalement de l'expérience avec Java, Spring Boot, Kotlin, Angular et PostgreSQL.
-
-🇨🇦 J'ai vécu et travaillé au Canada pendant deux ans.
-
-🏃 Je pratique régulièrement la course à pieds et ai couru le Marathon de Paris.
+<p><b>Développeur d'applications</b> à l'<a href="https://www.pasteur.fr/">Institut Pasteur</a><br/>
+Java · Kotlin · Spring Boot · Angular · TypeScript · PostgreSQL</p>
 
 <p>
-💼 Pour en savoir plus sur mes expériences professionnelles :
- <a href ="https://www.linkedin.com/in/arnaudflaesch"> <img align="center" src="./logos/linkedin.png" alt="linkedin" height="30" /></a>
+  <a href="https://arnaudflaesch.github.io"><img src="assets/btn-website.svg" height="36" alt="Site web"/></a>
+  <a href="https://www.linkedin.com/in/arnaudflaesch"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@arnaudflaesch"><img src="assets/btn-medium.svg" height="36" alt="Medium"/></a>
+  <a href="https://stackoverflow.com/users/12927815"><img src="assets/btn-stackoverflow.svg" height="36" alt="Stack Overflow"/></a>
+  <a href="https://arnaudflaesch.github.io/contact/"><img src="assets/btn-contact.svg" height="36" alt="Me contacter"/></a>
 </p>
 
-<p>
-📝 Mes articles publiés sur Medium : 
- <a href ="https://medium.com/@arnaudflaesch"> <img align="center" src="./logos/medium.png" alt="medium" height="30" /></a>
-</p>
+</div>
 
-📫 Vous pouvez me contacter [ici](https://arnaudflaesch.github.io/contact/).
+## 👋 Bonjour
 
-🌐 Mon site web : <https://arnaudflaesch.github.io>.
+Ce profil regroupe mes projets personnels ainsi que des projets réalisés durant mes années d'études.
 
-<p style="display: flex; justify-items:center">
- 🖥️ Mon profil StackOverflow : 
- <a href ="https://stackoverflow.com/users/12927815"> <img align="center" height="30" alt="stackoverflow" src="./logos/stackoverflow.png"/></a>
-</p>
+- 👨‍💻 Actuellement développeur d'applications à l'[Institut Pasteur](https://www.pasteur.fr/).
+- 🧰 Expérience principalement avec **Java**, **Spring Boot**, **Kotlin**, **Angular** et **PostgreSQL**.
+- 🍁 Deux ans d'expatriation au Canada en tant que V.I.E.
+- 🏃 Coureur régulier, finisher du Marathon de Paris.
+- 📝 Articles publiés de temps en temps sur [Medium](https://medium.com/@arnaudflaesch).
 
-## Langages et outils utilisés
+## 🛠️ Langages et outils
 
-[<img src="https://angular.io/assets/images/logos/angular/angular.svg" height="40" alt="Angular"/>](https://angular.io)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" height="40" alt="react"/>](https://reactjs.org/)
-[<img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" height="40" alt="Jest"/>](https://jestjs.io)
-[<img src="https://www.chartjs.org/media/logo-title.svg" height="40" alt="chartjs"/>](https://www.chartjs.org)
-[<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" height="40" alt="cypress"/>](https://www.cypress.io)
-[<img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" height="40" alt="gatsby"/>](https://www.gatsbyjs.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" height="40" alt="javascript"/>](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" height="40" alt="typescript"/>](https://www.typescriptlang.org/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" height="40" alt="sass"/>](https://sass-lang.com)
+<table align="center">
+  <tr>
+    <td align="center"><b>Front-end</b></td>
+    <td align="center">
+      <a href="https://angular.dev"><img src="logos/stack/angular.svg" height="28" alt="Angular" title="Angular"/></a>
+      <a href="https://www.typescriptlang.org"><img src="logos/stack/typescript.svg" height="28" alt="TypeScript" title="TypeScript"/></a>
+      <a href="https://developer.mozilla.org/fr/docs/Web/CSS"><img src="logos/stack/css.svg" height="28" alt="CSS" title="CSS"/></a>
+      <a href="https://sass-lang.com"><img src="logos/stack/sass.svg" height="28" alt="Sass" title="Sass"/></a>
+      <a href="https://www.chartjs.org"><img src="logos/stack/chartjs.svg" height="28" alt="Chart.js" title="Chart.js"/></a>
+      <a href="https://react.dev"><img src="logos/stack/react.svg" height="28" alt="React" title="React"/></a>
+      <a href="https://nextjs.org"><img src="logos/stack/nextjs.svg" height="28" alt="Next.js" title="Next.js"/></a>
+      <a href="https://mui.com"><img src="logos/stack/materialui.svg" height="28" alt="Material UI" title="Material UI"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Back-end</b></td>
+    <td align="center">
+      <a href="https://openjdk.org"><img src="logos/stack/java.svg" height="28" alt="Java" title="Java"/></a>
+      <a href="https://kotlinlang.org"><img src="logos/stack/kotlin.svg" height="28" alt="Kotlin" title="Kotlin"/></a>
+      <a href="https://spring.io/projects/spring-boot"><img src="logos/stack/spring.svg" height="28" alt="Spring Boot" title="Spring Boot"/></a>
+      <a href="https://www.postgresql.org"><img src="logos/stack/postgresql.svg" height="28" alt="PostgreSQL" title="PostgreSQL"/></a>
+      <a href="https://gradle.org"><img src="logos/stack/gradle.svg" height="28" alt="Gradle" title="Gradle"/></a>
+      <a href="https://maven.apache.org"><img src="logos/stack/maven.svg" height="28" alt="Maven" title="Maven"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tests</b></td>
+    <td align="center">
+      <a href="https://vitest.dev"><img src="logos/stack/vitest.svg" height="28" alt="Vitest" title="Vitest"/></a>
+      <a href="https://jestjs.io"><img src="logos/stack/jest.svg" height="28" alt="Jest" title="Jest"/></a>
+      <a href="https://www.cypress.io"><img src="logos/stack/cypressio.svg" height="28" alt="Cypress" title="Cypress"/></a>
+      <a href="https://junit.org"><img src="logos/stack/junit.svg" height="28" alt="JUnit 5" title="JUnit 5"/></a>
+      <a href="https://rest-assured.io"><img src="logos/stack/restassured.svg" height="28" alt="REST Assured" title="REST Assured"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps &amp; outils</b></td>
+    <td align="center">
+      <a href="https://git-scm.com"><img src="logos/stack/git.svg" height="28" alt="Git" title="Git"/></a>
+      <a href="https://github.com"><img src="logos/stack/github.svg" height="28" alt="GitHub" title="GitHub"/></a>
+      <a href="https://gitlab.com"><img src="logos/stack/gitlab.svg" height="28" alt="GitLab" title="GitLab"/></a>
+      <a href="https://github.com/features/actions"><img src="logos/stack/githubactions.svg" height="28" alt="GitHub Actions" title="GitHub Actions"/></a>
+      <a href="https://www.jenkins.io"><img src="logos/stack/jenkins.svg" height="28" alt="Jenkins" title="Jenkins"/></a>
+      <a href="https://www.docker.com"><img src="logos/stack/docker.svg" height="28" alt="Docker" title="Docker"/></a>
+      <a href="https://kubernetes.io"><img src="logos/stack/kubernetes.svg" height="28" alt="Kubernetes" title="Kubernetes"/></a>
+      <a href="https://helm.sh"><img src="logos/stack/helm.svg" height="28" alt="Helm" title="Helm"/></a>
+      <a href="https://cloud.google.com"><img src="logos/stack/googlecloud.svg" height="28" alt="Google Cloud" title="Google Cloud"/></a>
+      <a href="https://snyk.io"><img src="logos/stack/snyk.svg" height="28" alt="Snyk" title="Snyk"/></a>
+      <a href="https://www.sonarsource.com/products/sonarcloud/"><img src="logos/stack/sonarqube.svg" height="28" alt="SonarQube Cloud" title="SonarQube Cloud"/></a>
+      <a href="https://www.codacy.com"><img src="logos/stack/codacy.svg" height="28" alt="Codacy" title="Codacy"/></a>
+      <a href="https://about.codecov.io"><img src="logos/stack/codecov.svg" height="28" alt="Codecov" title="Codecov"/></a>
+      <a href="https://docs.renovatebot.com"><img src="logos/stack/renovate.svg" height="28" alt="Renovate" title="Renovate"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI</b></td>
+    <td align="center">
+      <a href="https://www.claude.com/product/claude-code"><img src="logos/stack/claude.svg" height="28" alt="Claude Code" title="Claude Code"/></a>
+      <a href="https://github.com/features/copilot"><img src="logos/stack/githubcopilot.svg" height="28" alt="GitHub Copilot" title="GitHub Copilot"/></a>
+    </td>
+  </tr>
+</table>
 
-[<img src="https://www.vectorlogo.zone/logos/java/java-ar21.svg" height="40" alt="java"/>](https://www.java.com)
-[<img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" height="40" alt="spring"/>](https://spring.io/)
-[<img src="https://raw.githubusercontent.com/gilbarbara/logos/52addcaa18dfecb4df77f3ee0753dca6b98187ad/logos/spring-icon.svg" height="40" alt="kotlin"/>](https://kotlinlang.org)
+## 🏅 Certifications
 
-[<img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" height="40" alt="jenkins"/>](https://www.jenkins.io)
-[<img src="https://brandeps.com/logo-download/S/Snyk-logo-vector-01.svg" height="40" alt="snyk"/>](https://snyk.io)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" height="40" alt="docker"/>](https://www.docker.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="postgresql"/>](https://www.postgresql.org)
-[<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" height="40" alt="git"/>](https://git-scm.com/)
-[<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" height="40" alt="nodejs"/>](https://nodejs.org)
-[<img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" height="40" alt="heroku"/>](https://heroku.com)
+<table>
+  <tr>
+    <td align="center"><b>Google Cloud</b></td>
+    <td align="center">
+      <a href="https://www.credly.com/badges/b849f990-e002-40ac-b8dd-ac3f5f9fa211"><img src="badges/cloud-digital-leader-certification.png" height="90" alt="Cloud Digital Leader"/></a>
+      <a href="https://www.credly.com/badges/6fc2687b-3a79-4828-b164-f5da38917bd0"><img src="badges/professional-cloud-developer-certification.png" height="90" alt="Professional Cloud Developer"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>GitHub</b></td>
+    <td align="center">
+      <a href="https://www.credly.com/badges/85ef131c-c299-4bd5-aa55-77141c16c822"><img src="badges/github-foundations.png" height="90" alt="GitHub Foundations"/></a>
+      <a href="https://www.credly.com/badges/bcc83162-8396-4e95-b73d-b89ad2658027"><img src="badges/github-actions.png" height="90" alt="GitHub Actions"/></a>
+      <a href="https://www.credly.com/badges/a20775eb-8713-4013-b0fe-d5e359a543e8"><img src="badges/github-advanced-security.png" height="90" alt="GitHub Advanced Security"/></a>
+      <a href="https://learn.microsoft.com/fr-fr/users/arnaudflaesch-5043/credentials/84831c38dd0a695a"><img src="badges/github-administration.png" height="90" alt="GitHub Administration"/></a>
+      <a href="https://www.credly.com/badges/e8fd9833-c41b-40b9-8af6-7c7105b7f5c2"><img src="badges/github-copilot.png" height="90" alt="GitHub Copilot"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Scrum.org</b></td>
+    <td align="center">
+      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSM1.png" height="85" alt="PSM I"/></a>
+      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSM2.png" height="85" alt="PSM II"/></a>
+      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSPO1.png" height="85" alt="PSPO I"/></a>
+      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSPO2.png" height="85" alt="PSPO II"/></a>
+      <a href="https://www.scrum.org/user/1355891/"><img src="badges/PSK1.png" height="85" alt="PSK I"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Scaled Agile</b></td>
+    <td align="center">
+      <a href="https://www.credly.com/badges/73047751-ef1f-47b9-a0d1-6c4f24319c61"><img src="badges/certified-safe-6-agilist.png" height="90" alt="SAFe 6 Agilist"/></a>
+    </td>
+  </tr>
+</table>
 
-## Certifications obtenues
-
-[<img src="/badges/cloud-digital-leader-certification.png" height="100" alt="Cloud Digital Leader"/>](https://www.credly.com/badges/b849f990-e002-40ac-b8dd-ac3f5f9fa211)
-[<img src="/badges/professional-cloud-developer-certification.png" height="100" alt="Professional Cloud Developer"/>](https://www.credly.com/badges/6fc2687b-3a79-4828-b164-f5da38917bd0)
-[<img src="/badges/github-actions.png" height="100" alt="GitHub Actions"/>](https://www.credly.com/badges/bcc83162-8396-4e95-b73d-b89ad2658027)
-[<img src="/badges/github-advanced-security.png" height="100" alt="GitHub Advanced Security"/>](https://www.credly.com/badges/a20775eb-8713-4013-b0fe-d5e359a543e8)
-[<img src="/badges/github-administration.png" height="100" alt="GitHub Administration"/>](https://learn.microsoft.com/fr-fr/users/arnaudflaesch-5043/credentials/84831c38dd0a695a)
-[<img src="/badges/github-foundations.png" height="100" alt="GitHub Foundations"/>](https://www.credly.com/badges/85ef131c-c299-4bd5-aa55-77141c16c822)
-[<img src="/badges/github-copilot.png" height="100" alt="GitHub Copilot"/>](https://www.credly.com/badges/e8fd9833-c41b-40b9-8af6-7c7105b7f5c2)
-[<img src="/badges/PSM1.png" height="95" alt="PSM 1"/>](https://www.scrum.org/user/1355891/)
-[<img src="/badges/PSM2.png" height="95" alt="PSM 2"/>](https://www.scrum.org/user/1355891/)
-[<img src="/badges/PSPO1.png" height="95" alt="PSPO 1"/>](https://www.scrum.org/user/1355891/)
-[<img src="/badges/PSPO2.png" height="95" alt="PSPO 2"/>](https://www.scrum.org/user/1355891/)
-[<img src="/badges/PSK1.png" height="95" alt="PSK 1"/>](https://www.scrum.org/user/1355891/)
-[<img src="/badges/certified-safe-6-agilist.png" height="100" alt="SAFe 6 Agilist"/>](https://www.credly.com/badges/73047751-ef1f-47b9-a0d1-6c4f24319c61)
-
-
-## Mes derniers articles sur Medium
+## 📝 Mes derniers articles sur Medium
 
 <!-- BLOG-POST-LIST:START -->
 
@@ -78,6 +137,17 @@ J'ai principalement de l'expérience avec Java, Spring Boot, Kotlin, Angular et 
 - [Gérer les dépendances d’un projet logiciel facilement avec Renovate](https://medium.com/publicis-sapient-france/gerer-les-dependances-dun-projet-logiciel-facilement-avec-renovate-a9538cb18327?source=rss-3c59a8fbc26a------2)
 <!-- BLOG-POST-LIST:END -->
 
-## Langages des projets sur ce GitHub
+## 📊 Activité sur GitHub
 
-!["Most used languages"](https://github-readme-stats.vercel.app/api/top-langs/?username=ArnaudFlaesch&layout=compact)
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArnaudFlaesch&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArnaudFlaesch&theme=github" height="170" alt="Langages par dépôt"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArnaudFlaesch&theme=github_dark"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ArnaudFlaesch&theme=github" height="170" alt="Langages les plus utilisés dans les commits"/>
+</picture>
+
+</div>
