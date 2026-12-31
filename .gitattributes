@@ -1,0 +1,3 @@
+# Always check out text files with LF endings, as set in .editorconfig
+* text=auto eol=lf
+*.png binary
